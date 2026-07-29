@@ -1,0 +1,47 @@
+:root{
+  /* Blue scale */
+  --blue-50:#EEF3FF; --blue-100:#DCE7FF; --blue-200:#BED0FF; --blue-300:#91ADFF;
+  --blue-400:#5C83F5; --blue-500:#2F62EA; --blue-600:#1646D8; --blue-700:#1038B5;
+  --blue-800:#102F8D; --blue-900:#10245F; --blue-950:#091638;
+  /* Green scale */
+  --green-50:#EEFBF0; --green-100:#D7F7DB; --green-200:#AFEFB7; --green-300:#83E38D;
+  --green-400:#63DC70; --green-500:#53D661; --green-600:#32B944; --green-700:#258F35;
+  --green-800:#216F2C; --green-900:#1E5B28; --green-950:#0C3214;
+  /* Yellow accent */
+  --yellow-400:#FFD447;
+  /* Neutrals */
+  --neutral-0:#FFFFFF; --neutral-50:#F8FAFC; --neutral-100:#F1F4F8; --neutral-200:#E4E9F0;
+  --neutral-300:#CBD3DF; --neutral-400:#98A4B3; --neutral-500:#687586; --neutral-600:#4A5665;
+  --neutral-700:#34404E; --neutral-800:#202A35; --neutral-900:#111820; --neutral-950:#080D12;
+  /* Functional */
+  --success-bg:#EEFBF0; --success-border:#83E38D; --success-icon:#258F35; --success-text:#1E5B28;
+  --warning-bg:#FFF8DE; --warning-border:#FFD447; --warning-icon:#C18400; --warning-text:#725000;
+  --error-bg:#FFF0F0; --error-border:#F59A9A; --error-icon:#D63C3C; --error-text:#8A2020;
+  --info-bg:#EEF3FF; --info-border:#91ADFF; --info-icon:#1646D8; --info-text:#102F8D;
+  --pending-bg:#F4F0FF; --pending-border:#C7B5F7; --pending-icon:#744CC7; --pending-text:#513590;
+  /* WhatsApp */
+  --whatsapp-bg:#16A765; --whatsapp-hover:#128653;
+
+  /* Semantic aliases */
+  --color-brand-primary: var(--blue-600);
+  --color-brand-primary-hover: var(--blue-700);
+  --color-brand-primary-active: var(--blue-800);
+  --color-brand-primary-dark: var(--blue-900);
+  --color-brand-secondary: var(--green-500);
+  --color-brand-accent: var(--yellow-400);
+  --color-focus-ring: var(--blue-300);
+  --color-background-default: var(--neutral-0);
+  --color-background-page: var(--neutral-50);
+  --color-background-subtle: var(--blue-50);
+  --color-background-alt: var(--neutral-100);
+  --color-text-primary: var(--neutral-800);
+  --color-text-secondary: var(--neutral-600);
+  --color-text-muted: var(--neutral-400);
+  --color-text-inverse: var(--neutral-0);
+  --color-border-default: var(--neutral-200);
+  --color-border-strong: var(--neutral-300);
+  --color-status-success: var(--success-text);
+  --color-status-warning: var(--warning-text);
+  --color-status-error: var(--error-text);
+  --color-status-info: var(--info-text);
+}

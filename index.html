@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/segurocor-design-system-86fdd84b-ed68-440c-90be-b4894e30e98b/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/segurocor-design-system-86fdd84b-ed68-440c-90be-b4894e30e98b/tokens/colors.css">
+<link rel="stylesheet" href="_ds/segurocor-design-system-86fdd84b-ed68-440c-90be-b4894e30e98b/tokens/typography.css">
+<link rel="stylesheet" href="_ds/segurocor-design-system-86fdd84b-ed68-440c-90be-b4894e30e98b/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/segurocor-design-system-86fdd84b-ed68-440c-90be-b4894e30e98b/tokens/effects.css">
+<link rel="stylesheet" href="_ds/segurocor-design-system-86fdd84b-ed68-440c-90be-b4894e30e98b/tokens/base.css">
+<link rel="stylesheet" href="_ds/segurocor-design-system-86fdd84b-ed68-440c-90be-b4894e30e98b/styles.css">
+<script src="_ds/segurocor-design-system-86fdd84b-ed68-440c-90be-b4894e30e98b/_ds_bundle.js"></script>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<script src="./image-slot.js"></script>
+<style>
+  body{margin:0}
+  a{color:var(--blue-600);text-decoration:none}
+  a:hover{color:var(--blue-700)}
+  .wa-fab{position:fixed;bottom:28px;right:28px;z-index:40}
+</style>
+</helmet>
+
+<header style="display:flex;align-items:center;justify-content:space-between;padding:20px 64px;border-bottom:1px solid var(--color-border-default);background:#fff;position:sticky;top:0;z-index:30">
+  <span style="font-family:var(--font-brand);font-weight:800;font-size:22px;color:var(--blue-900)">Seguro<span style="color:var(--green-600)">Cor</span></span>
+  <nav style="display:flex;gap:32px;font:var(--text-label);color:var(--color-text-secondary)">
+    <a href="#coberturas" style="color:inherit">Coberturas</a>
+    <a href="#planos" style="color:inherit">Planos</a>
+    <a href="#comparativo" style="color:inherit">Comparativo</a>
+    <a href="#depoimentos" style="color:inherit">Depoimentos</a>
+    <a href="#faq" style="color:inherit">FAQ</a>
+  </nav>
+  <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Button" variant="whatsapp">Falar no WhatsApp</x-import>
+</header>
+
+<section style="padding:96px 64px;display:flex;gap:64px;align-items:center;background:var(--neutral-0)">
+  <div style="flex:1;max-width:560px">
+    <span style="font:var(--text-label);letter-spacing:var(--tracking-label-caps);text-transform:uppercase;color:var(--blue-600)">Seguro de Responsabilidade Civil Médica</span>
+    <h1 style="font:var(--text-display-l);font-family:var(--font-brand);letter-spacing:var(--tracking-title-lg);color:var(--neutral-900);margin:12px 0 20px">Sua carreira protegida contra <span style="color:var(--blue-600)">processos e indenizações</span></h1>
+    <p style="font:var(--text-body-l);color:var(--color-text-secondary);margin-bottom:32px">Cobertura jurídica e financeira completa para o exercício da medicina — do consultório ao centro cirúrgico, com defesa técnica desde a primeira notificação.</p>
+    <div style="display:flex;gap:16px;margin-bottom:28px">
+      <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Button" variant="whatsapp" size="large">Cotar agora no WhatsApp</x-import>
+      <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Button" variant="secondary" size="large">Ver coberturas</x-import>
+    </div>
+    <div style="display:flex;align-items:center;gap:12px">
+      <div style="display:flex">
+        <div style="width:32px;height:32px;border-radius:50%;background:var(--blue-100);border:2px solid #fff;margin-right:-10px"></div>
+        <div style="width:32px;height:32px;border-radius:50%;background:var(--green-100);border:2px solid #fff;margin-right:-10px"></div>
+        <div style="width:32px;height:32px;border-radius:50%;background:var(--blue-200);border:2px solid #fff"></div>
+      </div>
+      <span style="font:var(--text-body-s);color:var(--color-text-secondary)">Mais de <strong style="color:var(--neutral-900)">1.000 médicos</strong> protegidos</span>
+    </div>
+  </div>
+  <div style="flex:1;height:460px;border-radius:var(--radius-xl);position:relative;overflow:hidden">
+    <image-slot id="hero-medico" shape="rect" placeholder="Foto: médico atendendo paciente"></image-slot>
+    <div style="position:absolute;inset:0;display:flex;align-items:flex-end;padding:32px;pointer-events:none">
+      <div style="background:rgba(255,255,255,0.95);border-radius:var(--radius-l);padding:24px;width:100%;box-shadow:var(--shadow-high);pointer-events:auto">
+        <div style="font:var(--text-label);color:var(--color-text-secondary);margin-bottom:8px">Cobertura ativa</div>
+        <div style="font:var(--text-h3);font-family:var(--font-brand);color:var(--neutral-900);margin-bottom:12px">Até R$ 2.000.000</div>
+        <div style="display:flex;gap:8px">
+          <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Badge" label="Defesa técnica inclusa" tone="success"></x-import>
+          <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Badge" label="Danos morais e materiais" tone="info"></x-import>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding:56px 64px;background:var(--blue-950)">
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;max-width:1200px;margin:0 auto">
+    <div style="text-align:center"><div style="font:var(--text-display-m);font-family:var(--font-brand);color:#fff;letter-spacing:var(--tracking-title-lg)">1.000+</div><div style="font:var(--text-body-s);color:var(--neutral-300);margin-top:4px">médicos segurados</div></div>
+    <div style="text-align:center"><div style="font:var(--text-display-m);font-family:var(--font-brand);color:#fff;letter-spacing:var(--tracking-title-lg)">98%</div><div style="font:var(--text-body-s);color:var(--neutral-300);margin-top:4px">sinistros com defesa iniciada em 48h</div></div>
+    <div style="text-align:center"><div style="font:var(--text-display-m);font-family:var(--font-brand);color:#fff;letter-spacing:var(--tracking-title-lg)">R$ 2M</div><div style="font:var(--text-body-s);color:var(--neutral-300);margin-top:4px">limite máximo de indenização</div></div>
+    <div style="text-align:center"><div style="font:var(--text-display-m);font-family:var(--font-brand);color:#fff;letter-spacing:var(--tracking-title-lg)">15 min</div><div style="font:var(--text-body-s);color:var(--neutral-300);margin-top:4px">para simular sua cotação</div></div>
+  </div>
+</section>
+
+<section id="coberturas" style="padding:96px 64px">
+  <div style="max-width:640px;margin:0 auto 56px;text-align:center">
+    <h2 style="font:var(--text-h2);font-family:var(--font-brand);color:var(--neutral-900);margin-bottom:12px">Por que todo médico precisa de RC profissional</h2>
+    <p style="font:var(--text-body-m);color:var(--color-text-secondary)">Um único processo por erro ou suposto erro médico pode custar anos de patrimônio e reputação. A cobertura entra antes que o problema cresça.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1200px;margin:0 auto">
+    <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Card">
+      <div style="width:48px;height:48px;border-radius:50%;background:var(--blue-50);display:flex;align-items:center;justify-content:center;margin-bottom:16px"><i class="ph ph-scales" style="font-size:22px;color:var(--blue-600)"></i></div>
+      <div style="font:var(--text-h4);font-family:var(--font-brand);color:var(--neutral-900);margin-bottom:8px">Defesa técnica e jurídica</div>
+      <div style="font:var(--text-body-s);color:var(--color-text-secondary)">Advogados especializados em direito médico desde a primeira notificação do CRM, MP ou Judiciário.</div>
+    </x-import>
+    <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Card">
+      <div style="width:48px;height:48px;border-radius:50%;background:var(--blue-50);display:flex;align-items:center;justify-content:center;margin-bottom:16px"><i class="ph ph-currency-circle-dollar" style="font-size:22px;color:var(--blue-600)"></i></div>
+      <div style="font:var(--text-h4);font-family:var(--font-brand);color:var(--neutral-900);margin-bottom:8px">Indenizações cobertas</div>
+      <div style="font:var(--text-body-s);color:var(--color-text-secondary)">Danos morais, materiais e estéticos reconhecidos judicialmente, com limites de até R$ 2 milhões.</div>
+    </x-import>
+    <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Card">
+      <div style="width:48px;height:48px;border-radius:50%;background:var(--blue-50);display:flex;align-items:center;justify-content:center;margin-bottom:16px"><i class="ph ph-first-aid-kit" style="font-size:22px;color:var(--blue-600)"></i></div>
+      <div style="font:var(--text-h4);font-family:var(--font-brand);color:var(--neutral-900);margin-bottom:8px">Todas as especialidades</div>
+      <div style="font:var(--text-body-s);color:var(--color-text-secondary)">Cobertura ajustada ao risco da sua especialidade — clínica, cirúrgica ou de alta complexidade.</div>
+    </x-import>
+    <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Card">
+      <div style="width:48px;height:48px;border-radius:50%;background:var(--blue-50);display:flex;align-items:center;justify-content:center;margin-bottom:16px"><i class="ph ph-file-text" style="font-size:22px;color:var(--blue-600)"></i></div>
+      <div style="font:var(--text-h4);font-family:var(--font-brand);color:var(--neutral-900);margin-bottom:8px">Assistência em processos éticos</div>
+      <div style="font:var(--text-body-s);color:var(--color-text-secondary)">Suporte completo em sindicâncias e processos éticos abertos pelo Conselho Regional de Medicina.</div>
+    </x-import>
+    <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Card">
+      <div style="width:48px;height:48px;border-radius:50%;background:var(--blue-50);display:flex;align-items:center;justify-content:center;margin-bottom:16px"><i class="ph ph-clock-counter-clockwise" style="font-size:22px;color:var(--blue-600)"></i></div>
+      <div style="font:var(--text-h4);font-family:var(--font-brand);color:var(--neutral-900);margin-bottom:8px">Cobertura retroativa</div>
+      <div style="font:var(--text-body-s);color:var(--color-text-secondary)">Atendimentos realizados antes da contratação também podem ser cobertos, conforme apólice.</div>
+    </x-import>
+    <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Card">
+      <div style="width:48px;height:48px;border-radius:50%;background:var(--blue-50);display:flex;align-items:center;justify-content:center;margin-bottom:16px"><i class="ph ph-headset" style="font-size:22px;color:var(--blue-600)"></i></div>
+      <div style="font:var(--text-h4);font-family:var(--font-brand);color:var(--neutral-900);margin-bottom:8px">Especialista humano sempre</div>
+      <div style="font:var(--text-body-s);color:var(--color-text-secondary)">Um consultor acompanha sua apólice do início ao fim — sem robôs decidindo seu caso.</div>
+    </x-import>
+  </div>
+</section>
+
+<section style="padding:80px 64px;background:var(--blue-50)">
+  <div style="max-width:1200px;margin:0 auto">
+    <h2 style="font:var(--text-h2);font-family:var(--font-brand);color:var(--neutral-900);margin-bottom:48px;text-align:center">Como funciona a cotação</h2>
+    <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Timeline" steps="{{ timelineSteps }}" current-index="{{ 3 }}" hint-size="100%,140px"></x-import>
+  </div>
+</section>
+
+<section id="planos" style="padding:96px 64px">
+  <div style="max-width:640px;margin:0 auto 56px;text-align:center">
+    <h2 style="font:var(--text-h2);font-family:var(--font-brand);color:var(--neutral-900);margin-bottom:12px">Planos e preços</h2>
+    <p style="font:var(--text-body-m);color:var(--color-text-secondary)">Valores de referência — sua cotação final considera especialidade, tempo de formado e histórico.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1080px;margin:0 auto">
+    <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Card">
+      <div style="font:var(--text-label);text-transform:uppercase;letter-spacing:var(--tracking-label-caps);color:var(--color-text-secondary);margin-bottom:12px">Essencial</div>
+      <div style="font:var(--text-display-m);font-family:var(--font-brand);color:var(--neutral-900);margin-bottom:4px">R$ 89<span style="font:var(--text-body-m);color:var(--color-text-secondary)">/mês</span></div>
+      <div style="font:var(--text-body-s);color:var(--color-text-secondary);margin-bottom:24px">Cobertura até R$ 300 mil</div>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:28px;font:var(--text-body-s);color:var(--neutral-800)">
+        <div>✓ Defesa técnica inclusa</div><div>✓ Danos morais e materiais</div><div>✓ Assistência em processos éticos</div><div style="color:var(--neutral-400)">— Cobertura retroativa</div>
+      </div>
+      <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Button" variant="secondary" style="width:100%">Selecionar plano</x-import>
+    </x-import>
+    <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Card" variant="premium">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px">
+        <div style="font:var(--text-label);text-transform:uppercase;letter-spacing:var(--tracking-label-caps);color:var(--blue-600)">Completo</div>
+        <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Badge" label="Mais escolhido" tone="info"></x-import>
+      </div>
+      <div style="font:var(--text-display-m);font-family:var(--font-brand);color:var(--neutral-900);margin-bottom:4px">R$ 159<span style="font:var(--text-body-m);color:var(--color-text-secondary)">/mês</span></div>
+      <div style="font:var(--text-body-s);color:var(--color-text-secondary);margin-bottom:24px">Cobertura até R$ 1 milhão</div>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:28px;font:var(--text-body-s);color:var(--neutral-800)">
+        <div>✓ Defesa técnica inclusa</div><div>✓ Danos morais e materiais</div><div>✓ Assistência em processos éticos</div><div>✓ Cobertura retroativa (2 anos)</div>
+      </div>
+      <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Button" style="width:100%">Selecionar plano</x-import>
+    </x-import>
+    <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Card">
+      <div style="font:var(--text-label);text-transform:uppercase;letter-spacing:var(--tracking-label-caps);color:var(--color-text-secondary);margin-bottom:12px">Alta complexidade</div>
+      <div style="font:var(--text-display-m);font-family:var(--font-brand);color:var(--neutral-900);margin-bottom:4px">R$ 289<span style="font:var(--text-body-m);color:var(--color-text-secondary)">/mês</span></div>
+      <div style="font:var(--text-body-s);color:var(--color-text-secondary);margin-bottom:24px">Cobertura até R$ 2 milhões</div>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:28px;font:var(--text-body-s);color:var(--neutral-800)">
+        <div>✓ Defesa técnica inclusa</div><div>✓ Danos morais e materiais</div><div>✓ Assistência em processos éticos</div><div>✓ Cobertura retroativa (5 anos)</div>
+      </div>
+      <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Button" variant="secondary" style="width:100%">Selecionar plano</x-import>
+    </x-import>
+  </div>
+  <p style="text-align:center;font:var(--text-body-s);color:var(--color-text-secondary);margin-top:24px">Valores ilustrativos para especialidades clínicas. Cirurgiões e obstetras: fale com um especialista para simulação exata.</p>
+</section>
+
+<section id="comparativo" style="padding:80px 64px;background:var(--blue-950);color:#fff">
+  <h2 style="font:var(--text-h2);font-family:var(--font-brand);margin-bottom:8px;text-align:center">Compare com clareza</h2>
+  <p style="font:var(--text-body-m);color:var(--neutral-300);text-align:center;margin-bottom:40px">O que costuma faltar em apólices genéricas de mercado.</p>
+  <div style="background:#fff;border-radius:var(--radius-l);overflow:hidden;max-width:900px;margin:0 auto">
+    <div style="display:grid;grid-template-columns:2fr 1fr 1fr;padding:16px 24px;font:var(--text-label);color:var(--neutral-500);border-bottom:1px solid var(--color-border-default)"><div></div><div>Apólice genérica</div><div style="color:var(--blue-600)">SeguroCor RC Médico</div></div>
+    <div style="display:grid;grid-template-columns:2fr 1fr 1fr;padding:14px 24px;font:var(--text-body-s);color:var(--neutral-800);border-bottom:1px solid var(--color-border-default)"><div>Defesa técnica desde a notificação</div><div>—</div><div style="color:var(--green-700);font-weight:600">✓</div></div>
+    <div style="display:grid;grid-template-columns:2fr 1fr 1fr;padding:14px 24px;font:var(--text-body-s);color:var(--neutral-800);border-bottom:1px solid var(--color-border-default)"><div>Assistência em processo ético-profissional</div><div>—</div><div style="color:var(--green-700);font-weight:600">✓</div></div>
+    <div style="display:grid;grid-template-columns:2fr 1fr 1fr;padding:14px 24px;font:var(--text-body-s);color:var(--neutral-800);border-bottom:1px solid var(--color-border-default)"><div>Cobertura retroativa</div><div>—</div><div style="color:var(--green-700);font-weight:600">✓</div></div>
+    <div style="display:grid;grid-template-columns:2fr 1fr 1fr;padding:14px 24px;font:var(--text-body-s);color:var(--neutral-800);border-bottom:1px solid var(--color-border-default)"><div>Especialista dedicado à sua apólice</div><div>—</div><div style="color:var(--green-700);font-weight:600">✓</div></div>
+    <div style="display:grid;grid-template-columns:2fr 1fr 1fr;padding:14px 24px;font:var(--text-body-s);color:var(--neutral-800)"><div>Acompanhamento do sinistro em tempo real</div><div>—</div><div style="color:var(--green-700);font-weight:600">✓</div></div>
+  </div>
+</section>
+
+<section id="depoimentos" style="padding:96px 64px">
+  <h2 style="font:var(--text-h2);font-family:var(--font-brand);color:var(--neutral-900);margin-bottom:48px;text-align:center">Quem já se protegeu</h2>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1200px;margin:0 auto">
+    <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Card">
+      <div style="font:var(--text-body-m);color:var(--neutral-800);margin-bottom:20px">"Precisei acionar o seguro numa notificação do CRM. A defesa técnica começou no mesmo dia — não fiquei sozinha em nenhum momento."</div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Avatar" initials="MC" size="40"></x-import>
+        <div><div style="font:var(--text-label);color:var(--neutral-900)">Dra. Marina Castro</div><div style="font:var(--text-body-s);color:var(--color-text-secondary)">Clínica geral, SP</div></div>
+      </div>
+    </x-import>
+    <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Card">
+      <div style="font:var(--text-body-m);color:var(--neutral-800);margin-bottom:20px">"Como cirurgião, o risco é diferente todo dia. A cobertura de R$ 2 milhões e a cobertura retroativa me deram tranquilidade real."</div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Avatar" initials="RT" size="40"></x-import>
+        <div><div style="font:var(--text-label);color:var(--neutral-900)">Dr. Rodrigo Teixeira</div><div style="font:var(--text-body-s);color:var(--color-text-secondary)">Cirurgia ortopédica, MG</div></div>
+      </div>
+    </x-import>
+    <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Card">
+      <div style="font:var(--text-body-m);color:var(--neutral-800);margin-bottom:20px">"Cotei em 15 minutos pelo WhatsApp e tive resposta de um especialista no mesmo dia. Muito mais simples do que eu esperava."</div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Avatar" initials="AL" size="40"></x-import>
+        <div><div style="font:var(--text-label);color:var(--neutral-900)">Dra. Ana Lúcia Prado</div><div style="font:var(--text-body-s);color:var(--color-text-secondary)">Residência médica, RJ</div></div>
+      </div>
+    </x-import>
+  </div>
+</section>
+
+<section id="faq" style="padding:96px 64px;max-width:760px;margin:0 auto">
+  <h2 style="font:var(--text-h2);font-family:var(--font-brand);color:var(--neutral-900);margin-bottom:32px;text-align:center">Perguntas frequentes</h2>
+  <sc-for list="{{ faqs }}" as="item" hint-placeholder-count="6">
+    <div style="padding:20px 0;border-bottom:1px solid var(--color-border-default)">
+      <div style="font:var(--text-label);color:var(--neutral-900);margin-bottom:6px">{{ item.q }}</div>
+      <div style="font:var(--text-body-s);color:var(--color-text-secondary)">{{ item.a }}</div>
+    </div>
+  </sc-for>
+</section>
+
+<section style="padding:96px 64px;background:var(--gradient-tech);text-align:center">
+  <h2 style="font:var(--text-h2);font-family:var(--font-brand);color:#fff;margin-bottom:16px;max-width:640px;margin-left:auto;margin-right:auto">Não espere um processo para se proteger</h2>
+  <p style="font:var(--text-body-l);color:rgba(255,255,255,0.9);max-width:560px;margin:0 auto 32px">Fale agora com um especialista e receba sua simulação de RC médico em minutos, sem compromisso.</p>
+  <x-import component-from-global-scope="SeguroCorDesignSystem_86fdd8.Button" variant="whatsapp" size="large">Cotar pelo WhatsApp</x-import>
+</section>
+
+<footer style="background:var(--blue-950);color:var(--neutral-300);padding:64px;display:flex;justify-content:space-between;font-family:var(--font-interface);font:var(--text-body-s)">
+  <div><div style="font-family:var(--font-brand);font-weight:800;font-size:20px;color:#fff;margin-bottom:12px">Seguro<span style="color:var(--green-500)">Cor</span></div><div>Proteção inteligente, simples e humana.</div></div>
+  <div style="display:flex;gap:64px">
+    <div><div style="color:#fff;margin-bottom:8px;font-weight:600">Produtos</div>RC Médico<br>Auto<br>Vida<br>Empresarial</div>
+    <div><div style="color:#fff;margin-bottom:8px;font-weight:600">Empresa</div>Sobre<br>Carreiras<br>Conteúdos</div>
+    <div><div style="color:#fff;margin-bottom:8px;font-weight:600">Atendimento</div>WhatsApp<br>Sinistro<br>Central de ajuda</div>
+  </div>
+</footer>
+
+<a class="wa-fab" href="https://wa.me/5511999999999" target="_blank" rel="noopener">
+  <div style="width:60px;height:60px;border-radius:50%;background:#16A765;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-high)">
+    <i class="ph ph-whatsapp-logo" style="font-size:30px;color:#fff"></i>
+  </div>
+</a>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      timelineSteps: [
+        { label: 'Simulação rápida', detail: 'Conte sua especialidade e histórico em poucos minutos.' },
+        { label: 'Proposta comparada', detail: 'Receba coberturas e valores lado a lado, sem letras miúdas.' },
+        { label: 'Especialista confirma', detail: 'Um consultor esclarece dúvidas antes da contratação.' },
+        { label: 'Apólice ativa', detail: 'Cobertura vigente e acompanhamento pela área do cliente.' }
+      ],
+      faqs: [
+        { q: 'O RC médico cobre processos abertos antes da contratação?', a: 'Depende do plano: os planos Completo e Alta Complexidade incluem cobertura retroativa de 2 e 5 anos, respectivamente.' },
+        { q: 'A defesa técnica está inclusa em todos os planos?', a: 'Sim. Todos os planos incluem defesa técnica e jurídica desde a primeira notificação, seja do CRM, do Ministério Público ou do Judiciário.' },
+        { q: 'O seguro cobre processos éticos no Conselho Regional de Medicina?', a: 'Sim, todos os planos incluem assistência em sindicâncias e processos ético-profissionais.' },
+        { q: 'Quanto tempo leva para receber uma cotação?', a: 'A simulação inicial leva cerca de 15 minutos pelo WhatsApp. A proposta final chega em até 24h úteis.' },
+        { q: 'O valor muda conforme a especialidade médica?', a: 'Sim. Especialidades cirúrgicas e de alta complexidade têm precificação própria, calculada por um especialista.' },
+        { q: 'Como acompanho um sinistro em andamento?', a: 'Pela área do cliente, com atualização em cada etapa, ou diretamente com seu consultor dedicado.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

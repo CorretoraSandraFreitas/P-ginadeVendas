@@ -1,0 +1,20 @@
+:root{
+  --text-display-xl: 700 64px/72px var(--font-brand);
+  --text-display-l: 700 52px/60px var(--font-brand);
+  --text-h1: 700 42px/50px var(--font-brand);
+  --text-h2: 700 34px/42px var(--font-brand);
+  --text-h3: 650 28px/36px var(--font-brand);
+  --text-h4: 650 22px/30px var(--font-brand);
+  --text-h5: 600 18px/26px var(--font-brand);
+  --text-body-l: 400 18px/30px var(--font-interface);
+  --text-body-m: 400 16px/26px var(--font-interface);
+  --text-body-s: 400 14px/22px var(--font-interface);
+  --text-caption: 500 12px/18px var(--font-interface);
+  --text-label: 600 14px/20px var(--font-interface);
+  --text-button: 650 15px/20px var(--font-brand);
+  --tracking-title-lg: -0.02em;
+  --tracking-title-md: -0.005em;
+  --tracking-body: 0em;
+  --tracking-label-caps: 0.06em;
+  --tracking-number: -0.02em;
+}
